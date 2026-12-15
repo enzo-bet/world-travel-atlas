@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://world-travel-atlas.vercel.app/sitemap.xml
