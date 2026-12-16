@@ -1,0 +1,25 @@
+// Exact dates from Wikidata (CC0) for the atlas entries, month 11: [kind, Wikidata id, year, what happened]
+(window.DAYS = window.DAYS || {})["11"] = {
+"1101": [["themepark",97125735,2022,"founded"]],
+"1103": [["park",22669854,2015,"founded"],["park",2664193,1984,"founded"]],
+"1104": [["heritage",1138108,1938,"founded"],["themepark",673656,2010,"opened"]],
+"1105": [["park",6023179,1966,"founded"]],
+"1107": [["city",36312,1884,"founded"]],
+"1108": [["heritage",651314,1962,"founded"]],
+"1110": [["heritage",852546,2000,"founded"],["park",175688,2003,"founded"]],
+"1111": [["garden",1276582,1875,"opened"],["park",1574010,1960,"founded"]],
+"1112": [["park",223969,1971,"founded"]],
+"1113": [["city",5083,1851,"founded"]],
+"1114": [["heritage",178124,1963,"founded"],["island",178124,1963,"founded"]],
+"1116": [["city",3926,1855,"founded"]],
+"1117": [["park",1702892,1982,"founded"],["park",1702923,1982,"founded"]],
+"1118": [["park",1968766,1998,"founded"]],
+"1120": [["park",829474,1996,"founded"]],
+"1122": [["city",16554,1858,"founded"],["city",48278,1675,"founded"],["park",1651313,1965,"founded"]],
+"1125": [["park",41858,1885,"founded"]],
+"1126": [["city",1342,1758,"founded"],["heritage",158822,1805,"began"],["street",426064,1755,"founded"]],
+"1127": [["heritage",131198,1833,"discovered"],["park",1968897,2001,"founded"]],
+"1128": [["park",2091798,1986,"founded"],["park",606749,1940,"founded"]],
+"1129": [["city",16553,1777,"founded"]],
+"1130": [["park",3364519,1948,"founded"]]
+};

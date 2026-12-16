@@ -1,0 +1,28 @@
+// Exact dates from Wikidata (CC0) for the atlas entries, month 04: [kind, Wikidata id, year, what happened]
+(window.DAYS = window.DAYS || {})["04"] = {
+"0401": [["city",34600,1889,"founded"],["city",34664,1889,"founded"],["city",48320,1889,"founded"],["city",26600,1889,"founded"],["park",1567025,1988,"founded"]],
+"0402": [["island",161258,1711,"discovered"]],
+"0403": [["park",163515,1940,"founded"],["park",7455211,1972,"founded"]],
+"0405": [["heritage",231140,1915,"founded"],["heritage",189657,1979,"founded"]],
+"0406": [["heritage",45957,1648,"opened"]],
+"0407": [["city",62823,1813,"founded"],["garden",264752,1766,"opened"],["heritage",547375,2022,"released"],["street",643520,1699,"founded"],["themepark",28963407,2017,"founded"]],
+"0408": [["heritage",189849,1949,"founded"],["park",827817,1934,"founded"]],
+"0409": [["park",789743,1976,"founded"]],
+"0410": [["city",28515,1821,"founded"],["park",1140044,1981,"founded"],["park",1474238,1948,"founded"],["park",3446446,1985,"founded"],["park",4227524,1996,"founded"]],
+"0411": [["city",33935,1909,"founded"],["heritage",379080,1593,"founded"],["park",379080,1593,"founded"],["park",3179197,1957,"founded"]],
+"0412": [["themepark",206521,1992,"opened"],["themepark",206521,1992,"founded"],["themepark",2313567,1992,"founded"]],
+"0414": [["heritage",733676,1971,"founded"],["park",1702870,1941,"founded"],["themepark",2562111,2003,"opened"]],
+"0415": [["themepark",843997,1983,"founded"],["themepark",843997,1983,"opened"],["themepark",605492,1983,"opened"]],
+"0416": [["themepark",892017,1992,"opened"]],
+"0418": [["garden",2627907,1914,"founded"],["garden",2627907,1914,"opened"]],
+"0419": [["heritage",301815,1944,"discovered"]],
+"0420": [["city",8969,1970,"founded"],["themepark",685790,1975,"founded"],["themepark",685790,1975,"opened"],["themepark",1414854,2000,"founded"]],
+"0421": [["city",1861,1782,"founded"],["city",2844,1960,"founded"],["heritage",2844,1960,"founded"],["park",580404,1942,"founded"]],
+"0422": [["themepark",764186,1998,"founded"],["themepark",16669013,1994,"opened"],["themepark",168754,1990,"founded"]],
+"0424": [["park",1891711,1935,"founded"],["park",1225209,1969,"founded"]],
+"0425": [["city",3748,1822,"founded"]],
+"0426": [["park",338542,1945,"founded"],["park",1673310,1930,"founded"]],
+"0428": [["themepark",54872003,2018,"founded"]],
+"0429": [["park",40544,1976,"founded"],["park",1968721,1991,"founded"],["park",164798,2005,"founded"]],
+"0430": [["park",1566469,1986,"founded"],["themepark",377592,1989,"founded"],["themepark",1337576,1912,"opened"],["themepark",819530,1967,"opened"]]
+};

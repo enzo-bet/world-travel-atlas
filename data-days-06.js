@@ -1,0 +1,28 @@
+// Exact dates from Wikidata (CC0) for the atlas entries, month 06: [kind, Wikidata id, year, what happened]
+(window.DAYS = window.DAYS || {})["06"] = {
+"0601": [["city",33405,1821,"founded"],["park",1702897,1967,"founded"]],
+"0602": [["heritage",647777,1981,"founded"],["park",647777,1981,"founded"]],
+"0603": [["park",1968993,1927,"founded"]],
+"0604": [["themepark",54954056,2021,"opened"]],
+"0605": [["park",635414,1991,"founded"]],
+"0606": [["beach",464257,1944,"happened"],["beach",757273,1944,"happened"],["beach",832409,1944,"happened"],["beach",1138519,1944,"happened"],["beach",745883,1944,"happened"],["park",692011,1962,"founded"]],
+"0607": [["heritage",1353292,2008,"founded"],["themepark",1880820,1990,"opened"],["themepark",1063513,1968,"opened"]],
+"0609": [["city",612,1833,"founded"],["park",1124254,1967,"founded"]],
+"0610": [["garden",2027162,1967,"opened"],["island",194364,1596,"discovered"]],
+"0611": [["beach",28119743,2009,"founded"],["themepark",2581206,1988,"founded"]],
+"0612": [["heritage",1244337,1962,"founded"],["park",1244337,1962,"founded"]],
+"0614": [["park",1474721,1937,"founded"]],
+"0615": [["beach",2414727,1973,"opened"],["garden",1419691,1865,"opened"],["heritage",464004,1934,"founded"],["heritage",787425,2006,"founded"],["park",464004,1934,"founded"]],
+"0616": [["themepark",865312,2016,"opened"]],
+"0617": [["city",1040,1715,"founded"],["park",591878,1999,"founded"],["park",1703052,1959,"founded"]],
+"0619": [["heritage",120730,1868,"founded"],["themepark",1207585,1920,"opened"]],
+"0620": [["park",1557392,1968,"founded"]],
+"0621": [["park",945780,1909,"founded"],["park",569960,1909,"founded"],["park",761227,1909,"founded"]],
+"0622": [["garden",3466525,2012,"opened"]],
+"0623": [["park",253517,1936,"founded"]],
+"0625": [["park",3123440,1970,"founded"]],
+"0626": [["park",684121,2009,"founded"],["themepark",1807595,1993,"opened"]],
+"0627": [["street",778784,1792,"founded"],["themepark",1094325,1997,"founded"]],
+"0628": [["heritage",650710,1979,"founded"],["heritage",3821829,2006,"founded"],["park",650710,1979,"founded"],["park",866080,1980,"founded"],["park",1520216,1973,"founded"],["themepark",2961111,1997,"opened"]],
+"0629": [["city",62,1776,"founded"],["garden",4288751,2017,"released"],["heritage",372093,1938,"founded"],["park",372093,1938,"founded"]]
+};
